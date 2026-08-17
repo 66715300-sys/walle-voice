@@ -77,7 +77,7 @@ static void i2c_cmd_bytes(uint8_t *buf, int n) {
 void oled_init(void) {
   i2c_config_t cfg = {
     .mode = I2C_MODE_MASTER,
-    .sda_io_num = 8, .scl_io_num = 9,
+    .sda_io_num = 8, .scl_io_num = 6,
     .sda_pullup_en = GPIO_PULLUP_ENABLE,
     .scl_pullup_en = GPIO_PULLUP_ENABLE,
     .master.clk_speed = 400000,
