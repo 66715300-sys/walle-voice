@@ -18,6 +18,7 @@ jobs:
 
       - name: Merge binaries (single flash file)
         run: |
+          pip install -q esptool
           python3 -m esptool merge_bin \
             -o merged.bin \
             --flash_mode dio --flash_size 16MB \
