@@ -12,6 +12,7 @@ jobs:
 
       - name: Build firmware
         run: |
+          . /opt/esp/idf/export.sh
           idf.py set-target esp32s3
           idf.py build
 
